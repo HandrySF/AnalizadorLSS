@@ -1,0 +1,9 @@
+ent ->  suma
+ent ->  resta
+ent ->  multiplicacion
+t0 -> 5 mas 40
+suma -> = t0
+t1 -> 10 menos 2
+resta -> = t1
+t2 -> 10 mult 5
+multiplicacion -> = t2

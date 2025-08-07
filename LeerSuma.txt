@@ -1,0 +1,15 @@
+Inicio main
+{
+
+  var x ent;
+  var y ent;
+  var suma ent;
+
+  escribir("Escribe tu 1er num");
+  leer (x);
+  escribir("Escribe tu 2do num");
+  leer (y);
+  suma = x mas y;
+  escribir("La suma es: " + suma);
+
+}Fin

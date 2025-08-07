@@ -1,0 +1,9 @@
+Inicio main
+{
+
+  var mensaje cad;
+  escribir("Escribe tu mensaje");
+  leer (mensaje);
+  escribir("Se imprimio esto: " + mensaje);
+
+}Fin

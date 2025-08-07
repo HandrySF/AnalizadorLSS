@@ -1,0 +1,14 @@
+Inicio main
+{
+  var num3 ent;
+
+  escribir("Escribe tu 1er num");
+  leer (num3);
+
+  si(num3 == 2){
+	escribir("El valor es igual a 2");
+  }sino{
+	escribir("El valor no es igual a 2");
+  }
+
+}Fin

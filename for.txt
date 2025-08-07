@@ -1,0 +1,6 @@
+Inicio main
+{	
+	for(ent i = 0; i < 10; inc i){
+    		escribir("Valor de i:" + i);
+	}
+}FIN

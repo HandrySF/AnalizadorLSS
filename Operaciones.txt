@@ -1,0 +1,15 @@
+Inicio main
+{
+	var suma ent;
+	var resta ent;
+	var multiplicacion ent;
+
+	suma = 5 mas 40;
+	resta = 10 menos 2;
+	multiplicacion = 10 mult 5;
+
+	escribir("Resultado suma: " + suma);
+	escribir("Resultado resta: " + resta);
+	escribir("Resultado multiplicacion: " + multiplicacion);
+
+}FIN

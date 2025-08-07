@@ -1,0 +1,8 @@
+Inicio main
+{
+
+  var numero cad;
+  numero = "10";
+  escribir("Se imprimio esto: " + numero);
+
+}Fin
